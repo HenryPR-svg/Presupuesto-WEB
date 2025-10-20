@@ -119,7 +119,7 @@ body {
 }
 #tipo:focus {
   outline: none;
-  border-color: #667eea;
+  border-color: #17619e;
 }
 #descripcion,
 #valor {
@@ -132,10 +132,10 @@ body {
 #descripcion:focus,
 #valor:focus {
   outline: none;
-  border-color: #2196f3;
+  border-color: #17619e;
 }
 button[type="submit"] {
-  background-color: #2196f3;
+  background-color: #66717c;
   color: white;
   border: none;
   padding: 12px 24px;
@@ -225,6 +225,7 @@ button[type="submit"]:hover {
   margin-bottom: 10px;
   background-color: #f8f9fa;
   border-radius: 8px;
+  border: 1px solid #dee2e6;
   border-left: 4px solid #4caf50;
   transition: all 0.3s;
 }
@@ -248,7 +249,7 @@ button[type="submit"]:hover {
   font-weight: 600;
   margin-right: 10px;
   font-size: 16px;
-  color: #2c3e50;
+  color: #525f6b;
 }
 
 .elemento__porcentaje {
