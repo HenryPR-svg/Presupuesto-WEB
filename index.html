@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <title>Presupuesto personal</title>
+    <!-- Ionicons para los iconos de eliminar -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <!-- Sección del Presupuesto -->
+    <div class="presupuesto">
+      <div class="presupuesto__titulo">
+        Presupuesto de <span id="mes">Mes</span> <span id="anio">Año</span>
+      </div>
+
+      <div class="presupuesto__valor" id="Presupuesto">+0.00</div>
+
+      <div class="presupuesto__detalle">
+        <div class="presupuesto__ingresos">
+          <div class="presupuesto__ingresos--texto">Ingresos</div>
+          <div class="presupuesto__ingresos--valor" id="ingresos">+0.00</div>
+        </div>
+
+        <div class="presupuesto__egresos">
+          <div class="presupuesto__egresos--texto">Gastos</div>
+          <div class="presupuesto__egresos--valor" id="egresos">-0.00</div>
+          <div class="presupuesto__egresos--porcentaje" id="porcentaje"></div>
+        </div>
+      </div>
+    </div>
+    <!-- Contenedor principal con formulario y tabs -->
+    <div class="contenedor-principal">
+      <!-- seccion del formulario -->
+      <div class="formulario">
+        <h2>Transaccion</h2>
+        <form id="forma">
+          <select id="tipo">
+            <option value="ingreso">Ingreso</option>
+            <option value="egreso">Egreso</option>
+          </select>
+
+          <input type="text" id="descripcion" placeholder="Descripcion" />
+          <input type="number" id="valor" placeholder="Monto" step="0.01" />
+
+          <button type="submit">Agregar</button>
+        </form>
+      </div>
+
+      <!-- Seccion de listas con tabs -->
+      <div class="contenedor-tabs">
+        <!-- Tabs de navegación -->
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="ingresos">Ingresos</button>
+          <button class="tab-btn" data-tab="egresos">Egresos</button>
+        </div>
+
+        <!-- Contenido de los tabs -->
+        <div class="tab-contenido">
+          <!-- Lista de Ingresos -->
+          <div class="tab-panel active" id="tab-ingresos">
+            <div id="lista-ingresos"></div>
+          </div>
+
+          <!-- Lista de Egresos-->
+          <div class="tab-panel" id="tab-egresos">
+            <div id="lista-egresos"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="JS/app.js"></script>
+  </body>
+</html>
