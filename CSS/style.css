@@ -339,3 +339,53 @@ button[type="submit"]:hover {
     max-height: 500px;
   }
 }
+
+/* Fondo general un poco más claro */
+body {
+  background-color: #eef2f7;
+}
+
+/* Cambiar el color principal del botón */
+button[type="submit"] {
+  background-color: #17619e;
+}
+button[type="submit"]:hover {
+  background-color: #0f4b79;
+}
+
+/* Color de la cabecera del presupuesto */
+.presupuesto {
+  background-color: #ffffff;
+  border-top: 5px solid #17619e;
+}
+
+/* Color de los títulos de "Ingresos" y "Gastos" */
+.presupuesto__ingresos {
+  background-color: #e8f5e9;
+}
+.presupuesto__egresos {
+  background-color: #ffebee;
+}
+
+/* --- Efecto visual agregado por Henry Peña --- */
+
+/* Sombras suaves y bordes redondeados */
+.presupuesto,
+.formulario,
+.contenedor-tabs {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Suavizar el color de texto principal */
+.presupuesto__valor {
+  color: #1a2a3a;
+}
+
+/* Efecto hover muy leve en los cuadros */
+.presupuesto:hover,
+.formulario:hover,
+.contenedor-tabs:hover {
+  transform: scale(1.01);
+  transition: transform 0.2s ease;
+}
